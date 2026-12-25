@@ -5,7 +5,8 @@
 아이 설문 → 학년별 기준 → 부모 필요 → 3자 조율 보드 → 약속문·사인 → 인포그래픽 스케줄표(PNG) → 방학 기록장까지, 방학 계획을 **6단계 가족 회의**로 한 화면에서 끝내는 정적 웹앱입니다.
 단일 `index.html` 파일 하나로 이루어져 있으며, 외부 라이브러리·CDN·네트워크 요청 없이 오프라인에서 동작합니다. 모든 기록은 브라우저의 `localStorage`에만 저장됩니다.
 
-- 공개 URL: https://vacation-planner.vercel.app (배포 후 실제 주소로 갱신)
+- 공개 URL: **https://vacation-planner-pied.vercel.app/**
+- GitHub: https://github.com/hyunggyu874k/vacation-planner
 - 미리보기 이미지: `og.png` (1200×630), `cover-16x9.png` (1200×675, 오픈빌드 갤러리 대표 이미지)
 - 소개 쇼츠: `guide-shorts.mp4`
 
