@@ -1,0 +1,10 @@
+{
+  "name": "vacation-planner",
+  "version": "5.0.0",
+  "private": true,
+  "description": "아이와 함께 짜는 여름·겨울방학 스케줄표 — 가족 회의 6단계로 방학 계획과 인포그래픽 PNG·기록장까지 만드는 웹앱",
+  "scripts": {
+    "dev": "npx --yes serve . -l 4173",
+    "start": "npx --yes serve . -l 4173"
+  }
+}
